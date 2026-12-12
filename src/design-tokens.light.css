@@ -1,0 +1,63 @@
+/* Lung Family Design Tokens — LIGHT variant (v1)
+   Canonical source: timolung.github.io
+   Consumers: timolung.github.io (this site), and any other in-scope site
+   that wants a cream/warm-light palette. Copy-first; don't edit in place.
+   Pairs with design-tokens.dark.css — same token names, both variants
+   stay in lockstep. */
+
+:root {
+  /* Neutrals — warm cream */
+  --bg: #f5f1ea;
+  --surface: #ffffff;
+  --surface-raised: #faf7f2;
+  --border: #e3dcd2;
+  --border-hover: #c9bfb2;
+  --text: #1a1714;
+  --text-muted: #5a4f42;
+  --text-dim: #8a7f72;
+
+  /* Sage ramp (shared across variants) */
+  --sage-50: #eff4ee;
+  --sage-200: #c8d4c6;
+  --sage-400: #9bb89a;
+  --sage-600: #7a9179;
+  --sage-800: #415044;
+  --sage-900: #2a3a2d;
+
+  /* Accent aliases — light variant resolves to mid-deep rungs */
+  --accent: var(--sage-600);
+  --accent-hover: var(--sage-800);
+  --accent-active: var(--sage-800);
+  --accent-bg: var(--sage-50);
+  --accent-border: var(--sage-200);
+  --accent-fg: var(--sage-900);
+
+  /* Semantic hues — use sparingly, only for the stated meaning */
+  --warn: #9a6672; /* complementary rose: errors / warnings (darker for light bg) */
+  --info: #607a99; /* analogous slate-blue: informational marks */
+  --highlight: #a08758; /* triadic warm sand: rare emphasis (today, live) */
+
+  /* Typography */
+  --font-sans:
+    "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", sans-serif;
+  --font-display:
+    "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 500ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Shape */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+
+  /* Shadows — warm near-black so elevation reads warm on cream too */
+  --shadow-sm: 0 1px 2px 0 rgba(26, 23, 20, 0.08);
+  --shadow-md: 0 4px 12px -2px rgba(26, 23, 20, 0.12);
+  --shadow-lg: 0 12px 32px -8px rgba(26, 23, 20, 0.16);
+}
