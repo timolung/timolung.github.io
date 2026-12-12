@@ -19,7 +19,7 @@ export const sites: SiteLink[] = [
   {
     slug: "chinese",
     title: "HSK Chinese",
-    description: "Flashcards, graded stories, and a curated video feed for HSK 1–3.",
+    description: "Learning to not bring shame to my ancestors",
     href: "https://timolung.github.io/chinese/",
     image: "/sites/chinese.svg",
     imageFit: "contain",
@@ -34,7 +34,7 @@ export const sites: SiteLink[] = [
   {
     slug: "shayandtimo",
     title: "Shay & Timo",
-    description: "Our wedding website.",
+    description: "Wedding website. Two lungs, one heart.",
     href: "https://timolung.github.io/shayandtimo/",
     image: "/sites/wedding.jpg",
   },

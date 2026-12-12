@@ -8,15 +8,15 @@ export function App() {
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:py-14">
         <header className="mb-8 sm:mb-12">
           <h1 className="font-display text-4xl font-medium tracking-tight sm:text-5xl">
-            Some sites to help our lives
+            Timo's Vibecoded Corner
           </h1>
           <p className="mt-3 max-w-xl text-sm text-text-muted sm:text-base">
-            Free with the help of GitHub Pages &amp; Google Sheets.
+            Free with the help of GitHub Pages &amp; Google Sheets. I ain't paying a dime.
           </p>
         </header>
         <CardGrid />
       </main>
-      <footer className="border-t border-border px-4 py-6 text-center text-xs text-text-dim">
+      <footer className="border-t border-border px-4 py-6 text-center text-xs text-sage-600">
         The Lung Family
       </footer>
     </div>
