@@ -64,17 +64,34 @@ function NavBar() {
         ))}
       </nav>
 
-      {/* Mobile hamburger */}
+      {/* Mobile hamburger — three bars morph into an X when open. */}
       <button
         type="button"
         aria-label={menuOpen ? "Close menu" : "Open menu"}
         aria-expanded={menuOpen}
         onClick={() => setMenuOpen((v) => !v)}
-        className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-sm border border-border text-text transition-colors hover:border-border-hover md:hidden"
+        className="flex h-10 w-10 items-center justify-center rounded-sm border border-border text-text transition-colors duration-200 hover:border-accent-border hover:text-accent active:scale-95 md:hidden"
       >
-        <span className="block h-0.5 w-5 bg-current" />
-        <span className="block h-0.5 w-5 bg-current" />
-        <span className="block h-0.5 w-5 bg-current" />
+        <span className="relative block h-4 w-5">
+          <span
+            className={
+              "absolute left-0 block h-0.5 w-5 bg-current transition-transform duration-200 ease-out " +
+              (menuOpen ? "top-[7px] rotate-45" : "top-0")
+            }
+          />
+          <span
+            className={
+              "absolute left-0 top-[7px] block h-0.5 w-5 bg-current transition-opacity duration-200 ease-out " +
+              (menuOpen ? "opacity-0" : "opacity-100")
+            }
+          />
+          <span
+            className={
+              "absolute left-0 block h-0.5 w-5 bg-current transition-transform duration-200 ease-out " +
+              (menuOpen ? "top-[7px] -rotate-45" : "top-[14px]")
+            }
+          />
+        </span>
       </button>
 
       {/* Mobile dropdown */}
