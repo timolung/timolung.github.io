@@ -25,6 +25,13 @@ export const sites: SiteLink[] = [
     imageFit: "contain",
   },
   {
+    slug: "cdramas",
+    title: "cdramas",
+    description: "Personal cdrama watch queue with click-to-define subtitles.",
+    href: "https://timolung.github.io/cdramas/",
+    image: "/sites/cdramas.jpg",
+  },
+  {
     slug: "baby-calendar",
     title: "Baby Calendar",
     description: "Walnut's monthly calendar.",
