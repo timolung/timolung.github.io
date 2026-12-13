@@ -13,6 +13,7 @@ export type SiteLink = {
   href: string;
   image?: string; // optional — falls back to a placeholder tile
   imageFit?: "cover" | "contain"; // default cover
+  imagePosition?: string; // CSS object-position, default "center"
 };
 
 export const sites: SiteLink[] = [
@@ -30,6 +31,7 @@ export const sites: SiteLink[] = [
     description: "Personal cdrama watch queue with click-to-define subtitles.",
     href: "https://timolung.github.io/cdramas/",
     image: "/sites/cdramas.jpg",
+    imagePosition: "center 25%",
   },
   {
     slug: "baby-calendar",
@@ -37,6 +39,7 @@ export const sites: SiteLink[] = [
     description: "Walnut's monthly calendar.",
     href: "https://timolung.github.io/baby-calendar/",
     image: "/sites/baby-calendar.jpg",
+    imagePosition: "center 20%",
   },
   {
     slug: "shayandtimo",

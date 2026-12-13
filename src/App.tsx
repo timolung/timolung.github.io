@@ -236,6 +236,7 @@ function CardImage({ site }: { site: SiteLink }) {
         src={site.image}
         alt=""
         loading="lazy"
+        style={{ objectPosition: site.imagePosition ?? "center" }}
         className={
           "h-full w-full " +
           hoverEffect +
