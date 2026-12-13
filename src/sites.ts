@@ -28,7 +28,7 @@ export const sites: SiteLink[] = [
   {
     slug: "cdramas",
     title: "cdramas",
-    description: "Personal cdrama watch queue with click-to-define subtitles.",
+    description: "Shay's corner",
     href: "https://timolung.github.io/cdramas/",
     image: "/sites/cdramas.jpg",
     imagePosition: "center 25%",
@@ -36,7 +36,7 @@ export const sites: SiteLink[] = [
   {
     slug: "baby-calendar",
     title: "Baby Calendar",
-    description: "Walnut's monthly calendar.",
+    description: "Walnut's monthly calendar",
     href: "https://timolung.github.io/baby-calendar/",
     image: "/sites/baby-calendar.jpg",
     imagePosition: "center 20%",
